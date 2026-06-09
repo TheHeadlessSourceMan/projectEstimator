@@ -1,0 +1,54 @@
+{
+	"techRequired":[
+		"typescript",
+		"reactjs",
+		"unittesting"
+		],
+	"add":{
+		"logins":["firebase.auth.microsoft"],
+		"pages":[
+			{
+				"name":"page 1",
+				"apiCalls":{
+					"eventbrite":["get","set","delete"]
+				},
+				"ui":{
+					"framework":"reactjs+bootstrap",
+					"controls":3,
+					"customControls":1
+				},
+				"databases":[
+					{
+						"name":"db.table1",
+						"type":"firebase.firestore",
+						"crud":["read","update"]
+					},
+					{
+						"name":"db.table2",
+						"type":"firebase.firestore",
+						"crud":["read"]
+					}
+				]
+			},
+			{
+				"name":"page 2",
+				"ui":{
+					"framework":"reactjs+bootstrap",
+					"controls":3
+				},
+				"databases":[
+					{
+						"name":"db.table1",
+						"type":"firebase.firestore",
+						"crud":["read"]
+					},
+					{
+						"name":"db.table2",
+						"type":"firebase.firestore",
+						"crud":["read"]
+					}
+				]
+			}
+		]
+	}
+}

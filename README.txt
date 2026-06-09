@@ -1,0 +1,1 @@
+This tool is used for estimating how much a programming job will cost a client

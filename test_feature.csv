@@ -1,0 +1,18 @@
+category,name,rate,qty,subtotal
+"Logins"
+,"login to firebase.auth.microsoft",75,6,$450
+"None - page 1"
+,"api - eventbrite (3 calls)",75,18,$1350
+,"(3) reactjs+bootstrap controls",75,3,$225
+,"(3) reactjs+bootstrap custom controls",75,15,$1125
+,"read firebase.firestore db.table1",75,2,$150
+,"update firebase.firestore db.table1",75,3,$225
+,"read firebase.firestore db.table2",75,2,$150
+"None - page 2"
+,"(3) reactjs+bootstrap controls",75,3,$225
+,"read firebase.firestore db.table1",75,2,$150
+,"read firebase.firestore db.table2",75,2,$150
+
+SUBTOTAL,,,,$4200
+TAX,,,,$00
+TOTAL,,,,$4200
